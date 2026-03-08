@@ -1,11 +1,12 @@
-# Mini SIEM – Python Project
+# Mini SIEM – Projeto em Python
 
-This project simulates a basic SIEM (Security Information and Event Management) system.
+Este projeto simula um sistema básico de SIEM (Security Information and Event Management).
 
-The goal is to demonstrate understanding of:
-- Log ingestion
-- Event normalization
-- Correlation rules
-- Alert generation
+O objetivo é demonstrar entendimento de:
 
-This is an educational project focused on SOC and Blue Team fundamentals.
+- Coleta de logs
+- Normalização de eventos
+- Regras de correlação
+- Geração de alertas
+
+Este é um projeto educacional focado nos fundamentos de SOC e Blue Team.
